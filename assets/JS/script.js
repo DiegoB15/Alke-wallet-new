@@ -64,7 +64,7 @@ $(document).ready(function () {
         }
     });
 
-    // --- 2. PÁGINA DEPOSIT.HTML---
+    // --- 2. PÁGINA DEPOSIT.HTML  ---
     if ($('#saldoActual').length) {
         $('#saldoActual').text(formatter.format(saldo));
     }
