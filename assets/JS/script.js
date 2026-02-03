@@ -100,7 +100,7 @@ $(document).ready(function () {
 
     // --- 3. PÁGINA SENDMONEY.HTML ---
 
-    // Filtrar contactos en sendmoney.html
+    // Filtrar contactos en sendmoney.html 
     $('#buscarContacto').on('input', function () {
         var value = $(this).val().toLowerCase();
         $("#listaContactos li").filter(function () {
@@ -108,7 +108,7 @@ $(document).ready(function () {
             $(this).toggle($(this).find('h6').text().toLowerCase().indexOf(value) > -1);
         });
 
-        // Actualizar el datalist con los contactos que coincidan
+        // Actualizar el datalist con los contactos que coincidan 
         $('#contactosOptions').empty(); // Limpiar opciones
         $("#listaContactos li").each(function () {
             var nombre = $(this).find('h6').text();
@@ -224,7 +224,7 @@ $(document).ready(function () {
         alert(`Dinero enviado a ${nombreDestino} (Simulación)`);
     });
 
-    // --- 4. PÁGINA TRANSACTION.HTML ---
+    // --- 4. PÁGINA TRANSACTION.HTML ---  
 
     if (window.location.pathname.includes("transaction.html")) {
         const historial = JSON.parse(localStorage.getItem("historial")) || [];
